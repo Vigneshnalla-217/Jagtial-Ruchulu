@@ -1,11 +1,26 @@
-<div align="center">
+# Jagtial Ruchulu
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+## Prerequisites
 
-  <h1>Built with AI Studio</h2>
+- Node.js 24.x (or Node.js 22+)
+- npm
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Development
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+```bash
+npm install
+npm run dev
+```
 
-</div>
+## Type Check & Production Build
+
+```bash
+npm run lint
+npm run build
+```
+
+To preview the production build locally:
+
+```bash
+npm run preview
+```
